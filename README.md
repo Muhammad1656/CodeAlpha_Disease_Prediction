@@ -1,4 +1,4 @@
-# CodeAlpha_Disease_Prediction
+# Disease_Prediction
 
 > A production-grade machine learning pipeline for predicting breast cancer diagnosis (Malignant vs. Benign) from structured medical data — built with a recall-first evaluation philosophy appropriate for medical screening applications.
 
@@ -89,8 +89,8 @@ scikit-learn's `load_breast_cancer()` encodes the target as `0 = malignant`, `1 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Muhammad1656/CodeAlpha_Disease_Prediction.git
-cd CodeAlpha_Disease_Prediction
+git clone https://github.com/Muhammad1656/Disease_Prediction.git
+cd Disease_Prediction
 
 # 2. (Recommended) Create a virtual environment
 python3 -m venv venv
